@@ -1,0 +1,1 @@
+So, if you build the app and it loads a blank white page, that almost always means that you have an error in your HTML somewhere. Serve it on your local computer and it will tell you which page has the error. TypeScript is picky about missing opening/closing tags for HTML and components. 
